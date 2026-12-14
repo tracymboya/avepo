@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace | Avepo</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="wrap header-content">
+
+            <a href="index.html" class="brand">
+                <img src="images/Logo.jpg" alt="Avepo Logo">
+                <span>Avepo</span>
+            </a>
+
+            <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="marketplace.html" class="active">Marketplace</a>
+    <a href="login.html">Login</a>
+    <a href="register.html" class="nav-register">Create Account</a>
+</nav>
+
+        </div>
+    </header>
+
+    <!-- Marketplace Introduction -->
+    <main class="market-main">
+
+        <section class="marketplace-hero">
+            <div class="market-hero-content">
+                <p class="welcome-label">FRESH FROM THE FARM</p>
+
+                <h1>Discover Fresh Farm Produce</h1>
+
+                <p>
+                    Explore fresh agricultural products directly from
+                    farmers. Compare prices and find what you need.
+                </p>
+
+                <a href="#products" class="btn primary-btn">
+                    Explore Products
+                    <i class='bx bx-right-arrow-alt'></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Search -->
+        <section class="market-search-section">
+
+            <div class="market-heading">
+                <div>
+                    <h2>Our Marketplace</h2>
+                    <p>Find fresh produce from farmers.</p>
+                </div>
+            </div>
+
+            <div class="search-box">
+                <i class='bx bx-search'></i>
+
+                <input
+                    type="search"
+                    id="productSearch"
+                    placeholder="Search tomatoes, bananas, milk..."
+                >
+            </div>
+
+        </section>
+
+        <!-- Products -->
+        <section class="marketplace-products" id="products">
+
+            <div class="product-grid" id="productGrid">
+
+                <!-- Sample Product 1 -->
+                <article class="product-card" data-name="tomatoes">
+                    <img src="images/tomatoes.jpg" alt="Fresh Tomatoes">
+
+                    <div class="product-info">
+                        <span class="product-category">Vegetables</span>
+                        <h3>Fresh Tomatoes</h3>
+                        <p class="product-price">Available from farmers</p>
+
+                        <a href="product-details.html?product=tomatoes"
+                           class="btn product-btn">
+                            View Details
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Sample Product 2 -->
+                <article class="product-card" data-name="sukuma wiki kales">
+                    <img src="images/kales.jpg" alt="Fresh Sukuma Wiki">
+
+                    <div class="product-info">
+                        <span class="product-category">Vegetables</span>
+                        <h3>Sukuma Wiki</h3>
+                        <p class="product-price">Available from farmers</p>
+
+                        <a href="product-details.html?product=kales"
+                           class="btn product-btn">
+                            View Details
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Sample Product 3 -->
+                <article class="product-card" data-name="onions">
+                    <img src="images/onions.jpg" alt="Fresh Onions">
+
+                    <div class="product-info">
+                        <span class="product-category">Vegetables</span>
+                        <h3>Fresh Onions</h3>
+                        <p class="product-price">Available from farmers</p>
+
+                        <a href="product-details.html?product=onions"
+                           class="btn product-btn">
+                            View Details
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Sample Product 4 -->
+                <article class="product-card" data-name="bananas">
+                    <img src="images/bananas.jpg" alt="Fresh Bananas">
+
+                    <div class="product-info">
+                        <span class="product-category">Fruits</span>
+                        <h3>Fresh Bananas</h3>
+                        <p class="product-price">Available from farmers</p>
+
+                        <a href="product-details.html?product=bananas"
+                           class="btn product-btn">
+                            View Details
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Sample Product 5 -->
+                <article class="product-card" data-name="potatoes">
+                    <img src="images/Potatoes.jpg" alt="Fresh Potatoes">
+
+                    <div class="product-info">
+                        <span class="product-category">Cereals and Tubers</span>
+                        <h3>Potatoes</h3>
+                        <p class="product-price">Available from farmers</p>
+
+                        <a href="product-details.html?product=potatoes"
+                           class="btn product-btn">
+                            View Details
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Sample Product 6 -->
+                <article class="product-card" data-name="grapes">
+                    <img src="images/grapes.jpg" alt="Fresh Grapes">
+
+                    <div class="product-info">
+                        <span class="product-category">Fruits</span>
+                        <h3>Fresh Grapes</h3>
+                        <p class="product-price">Available from farmers</p>
+
+                        <a href="product-details.html?product=grapes"
+                           class="btn product-btn">
+                            View Details
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Sample Product 7 -->
+                <article class="product-card" data-name="beans">
+                    <img src="images/beans.jpg" alt="Dry Beans">
+
+                    <div class="product-info">
+                        <span class="product-category">Cereals and Legumes</span>
+                        <h3>Dry Beans</h3>
+                        <p class="product-price">Available from farmers</p>
+
+                        <a href="product-details.html?product=beans"
+                           class="btn product-btn">
+                            View Details
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Sample Product 8 -->
+                <article class="product-card" data-name="livestock">
+                    <img src="images/livestock.jpg" alt="Farm Livestock">
+
+                    <div class="product-info">
+                        <span class="product-category">Livestock</span>
+                        <h3>Livestock</h3>
+                        <p class="product-price">Available from farmers</p>
+
+                        <a href="product-details.html?product=livestock"
+                           class="btn product-btn">
+                            View Details
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Sample Product 9 -->
+                <article class="product-card" data-name="poultry chicken">
+                    <img src="images/Poultry.jpg" alt="Farm Poultry">
+
+                    <div class="product-info">
+                        <span class="product-category">Poultry</span>
+                        <h3>Farm Poultry</h3>
+                        <p class="product-price">Available from farmers</p>
+
+                        <a href="product-details.html?product=poultry"
+                           class="btn product-btn">
+                            View Details
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="loadingProducts" class="form-message">
+                Loading farmer products...
+            </p>
+
+            <p id="marketplaceMessage" class="form-message"></p>
+
+            <p id="noResults" class="form-message" style="display:none;">
+                No matching products found.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Avepo. Connecting farmers and buyers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

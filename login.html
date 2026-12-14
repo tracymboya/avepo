@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Avepo</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body class="auth-page">
+
+    <header class="site-header">
+        <div class="wrap header-content">
+
+            <a href="index.html" class="brand">
+                <img src="images/Logo.jpg" alt="Avepo Logo">
+                <span>Avepo</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="marketplace.html">Marketplace</a>
+                <a href="register.html">Create Account</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="auth-wrap">
+
+        <section class="auth-card">
+
+            <div class="auth-heading">
+                <span class="form-icon">
+                    <i class='bx bx-user-circle'></i>
+                </span>
+
+                <h1>Welcome Back!</h1>
+
+                <p>Log in to continue using Avepo.</p>
+            </div>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <p id="loginMessage" class="form-message"></p>
+
+                <button type="submit" id="loginButton" class="btn primary-btn">
+                    <i class='bx bx-log-in'></i>
+                    Login
+                </button>
+
+            </form>
+
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="register.html">Register here</a>
+            </p>
+
+            <a href="marketplace.html" class="back-link">
+                Continue browsing marketplace
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Avepo. Connecting farmers and buyers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | Avepo</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="wrap header-content">
+
+            <a href="index.html" class="brand">
+                <img src="images/Logo.jpg" alt="Avepo Logo">
+                <span>Avepo</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="marketplace.html">Marketplace</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="#" onclick="logoutUser()">Logout</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="details-main">
+
+        <a href="marketplace.html" class="back-link">
+            <i class='bx bx-arrow-back'></i>
+            Back to Marketplace
+        </a>
+
+        <p id="detailsMessage" class="form-message">
+            Loading product details...
+        </p>
+
+        <section id="productDetails" class="product-details" style="display:none;">
+
+            <div class="details-image">
+                <img id="detailImage" src="" alt="Product image">
+            </div>
+
+            <div class="details-content">
+
+                <span id="detailCategory" class="product-category">
+                    Farm Produce
+                </span>
+
+                <h1 id="detailName">Product Name</h1>
+
+                <p id="detailPrice" class="details-price"></p>
+
+                <p id="detailDescription"></p>
+
+                <div class="details-information">
+
+                    <div>
+                        <i class='bx bx-package'></i>
+                        <span>Quantity:</span>
+                        <strong id="detailQuantity"></strong>
+                    </div>
+
+                    <div>
+                        <i class='bx bx-map'></i>
+                        <span>Location:</span>
+                        <strong id="detailLocation"></strong>
+                    </div>
+
+                    <div>
+                        <i class='bx bx-user'></i>
+                        <span>Farmer:</span>
+                        <strong id="detailFarmer"></strong>
+                    </div>
+
+                    <div>
+                        <i class='bx bx-phone'></i>
+                        <span>Phone:</span>
+                        <strong id="detailPhone"></strong>
+                    </div>
+
+                </div>
+
+                <a id="contactFarmer" href="#" class="btn primary-btn">
+                    <i class='bx bx-phone-call'></i>
+                    Contact Farmer
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Avepo. Connecting farmers and buyers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

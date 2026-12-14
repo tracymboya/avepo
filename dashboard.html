@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Dashboard | Avepo</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body class="farmer-page">
+
+    <header class="site-header">
+        <div class="wrap header-content">
+
+            <a href="index.html" class="brand">
+                <img src="images/Logo.jpg" alt="Avepo Logo">
+                <span>Avepo</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="marketplace.html">Marketplace</a>
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="#" onclick="logoutUser()">Logout</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="dashboard-main">
+
+        <section class="dashboard-welcome">
+            <div>
+                <p class="welcome-label">FARMER DASHBOARD</p>
+                <h1>Welcome back, <span id="farmerName">Farmer</span>!</h1>
+                <p>Manage your farm products and keep your listings updated.</p>
+            </div>
+
+            <a href="add_product.html" class="btn primary-btn">
+                <i class='bx bx-plus'></i>
+                Add New Product
+            </a>
+        </section>
+
+        <section class="dashboard-stats">
+
+            <div class="stat-card">
+                <i class='bx bx-package'></i>
+                <div>
+                    <h2 id="totalProducts">0</h2>
+                    <p>My Products</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <i class='bx bx-store'></i>
+                <div>
+                    <h2>Marketplace</h2>
+                    <p>Reach potential buyers</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="farmer-listings">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Products</h2>
+                    <p>Products you have uploaded to Avepo.</p>
+                </div>
+            </div>
+
+            <p id="dashboardMessage" class="form-message"></p>
+
+            <div id="farmerProducts" class="farmer-products">
+
+                <p>Loading your products...</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Avepo. Connecting farmers and buyers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

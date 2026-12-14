@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Product | Avepo</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body class="farmer-page">
+
+    <header class="site-header">
+        <div class="wrap header-content">
+
+            <a href="index.html" class="brand">
+                <img src="images/Logo.jpg" alt="Avepo Logo">
+                <span>Avepo</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="marketplace.html">Marketplace</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="#" onclick="logoutUser()">Logout</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="page-shell">
+
+        <section class="form-container">
+
+            <div class="form-heading">
+                <span class="form-icon">
+                    <i class='bx bx-leaf'></i>
+                </span>
+
+                <h1>Add a Product</h1>
+                <p>Share your fresh farm produce with buyers.</p>
+            </div>
+
+            <form id="addProductForm" enctype="multipart/form-data">
+
+                <div class="form-group">
+                    <label for="productName">Product Name</label>
+                    <input
+                        type="text"
+                        id="productName"
+                        name="name"
+                        placeholder="e.g. Fresh Tomatoes"
+                        required
+                    >
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="productPrice">Price (KSh)</label>
+                        <input
+                            type="number"
+                            id="productPrice"
+                            name="price"
+                            min="1"
+                            step="0.01"
+                            placeholder="e.g. 100"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="productQuantity">Quantity</label>
+                        <input
+                            type="text"
+                            id="productQuantity"
+                            name="quantity"
+                            placeholder="e.g. Per kg, per crate"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="productLocation">Farm Location</label>
+                    <input
+                        type="text"
+                        id="productLocation"
+                        name="location"
+                        placeholder="e.g. Ukwala, Siaya"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="productPhone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="productPhone"
+                        name="phone"
+                        placeholder="e.g. 2547XXXXXXXX"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="productDescription">Product Description</label>
+                    <textarea
+                        id="productDescription"
+                        name="description"
+                        rows="4"
+                        placeholder="Describe your product, its freshness and availability..."
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="productImage">Product Image</label>
+                    <input
+                        type="file"
+                        id="productImage"
+                        name="image"
+                        accept="image/jpeg,image/png,image/webp"
+                        required
+                    >
+                    <small>Accepted formats: JPG, PNG and WEBP. Maximum size: 5 MB.</small>
+                </div>
+
+                <div class="image-preview" id="imagePreview">
+                    <img id="previewImage" src="" alt="Product preview">
+                </div>
+
+                <p id="addProductMessage" class="form-message"></p>
+
+                <button type="submit" id="uploadButton" class="btn primary-btn">
+                    <i class='bx bx-upload'></i>
+                    Upload Product
+                </button>
+
+                <a href="dashboard.html" class="back-link">
+                    Back to Dashboard
+                </a>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Avepo. Connecting farmers and buyers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

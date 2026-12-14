@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Avepo | Connecting Farmers and Buyers</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="wrap header-content">
+
+            <a href="index.html" class="brand">
+                <img src="images/Logo.jpg" alt="Avepo Logo">
+                <span>Avepo</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html" class="active" data-i18n="navHome">Home</a>
+                <a href="marketplace.html" data-i18n="navMarketplace">Marketplace</a>
+                <a href="login.html" data-i18n="navLogin">Login</a>
+                <a href="register.html" class="nav-register" data-i18n="navGetStarted">Get Started</a>
+
+                <select id="languageSelect" class="language-select" aria-label="Choose language">
+                    <option value="en">English</option>
+                    <option value="sw">Kiswahili</option>
+                    <option value="luo">Dholuo</option>
+                </select>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+
+        <section class="home-hero">
+
+            <div class="wrap home-hero-content">
+
+                <div class="hero-text">
+
+                    <p class="welcome-label" data-i18n="welcome">WELCOME TO AVEPO</p>
+
+                    <h1>
+                        <span data-i18n="heroTitle">Fresh From the Farm,</span>
+                        <span data-i18n="heroSubtitle">Straight to You.</span>
+                    </h1>
+
+                    <p data-i18n="heroDescription">
+                        Avepo connects farmers directly with buyers,
+                        making it easier to discover fresh agricultural
+                        products, explore prices and connect with local farmers.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="marketplace.html" class="btn primary-btn">
+                            <span data-i18n="exploreMarketplace">Explore Marketplace</span>
+                            <i class='bx bx-right-arrow-alt'></i>
+                        </a>
+
+                        <a href="register.html" class="btn secondary-btn" data-i18n="joinAvepo">
+                            Join Avepo
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-image">
+                    <img src="images/tomatoes.jpg"
+                         alt="Fresh agricultural produce and farming">
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="home-about wrap">
+
+            <div class="section-heading">
+                <p class="welcome-label" data-i18n="aboutLabel">ABOUT AVEPO</p>
+                <h2 data-i18n="aboutTitle">Bringing Farmers and Buyers Closer</h2>
+                <p data-i18n="aboutDescription">
+                    We make agricultural marketing easier by creating
+                    a direct connection between farmers and customers.
+                </p>
+            </div>
+
+            <div class="features-grid">
+
+                <article class="feature-card">
+                    <i class='bx bx-leaf'></i>
+                    <h3 data-i18n="freshProduce">Fresh Produce</h3>
+                    <p data-i18n="freshProduceDescription">
+                        Discover agricultural products offered directly
+                        by farmers.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <i class='bx bx-map'></i>
+                    <h3 data-i18n="localFarmers">Find Local Farmers</h3>
+                    <p data-i18n="localFarmersDescription">
+                        Explore products and connect with farmers in
+                        different locations.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <i class='bx bx-store'></i>
+                    <h3 data-i18n="easyMarketing">Easy Marketing</h3>
+                    <p data-i18n="easyMarketingDescription">
+                        Give farmers a convenient platform to showcase
+                        and manage their products.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="home-products">
+
+            <div class="wrap">
+
+                <div class="section-heading">
+                    <p class="welcome-label" data-i18n="exploreLabel">EXPLORE OUR MARKETPLACE</p>
+                    <h2 data-i18n="discoverProduce">Discover Farm Produce</h2>
+                    <p data-i18n="discoverDescription">
+                        Explore a variety of agricultural products
+                        available on Avepo.
+                    </p>
+                </div>
+
+                <div class="featured-grid">
+
+                    <article class="featured-card">
+                        <img src="images/tomatoes.jpg" alt="Fresh tomatoes">
+                        <h3 data-i18n="tomatoes">Fresh Tomatoes</h3>
+                    </article>
+
+                    <article class="featured-card">
+                        <img src="images/bananas.jpg" alt="Fresh bananas">
+                        <h3 data-i18n="bananas">Fresh Bananas</h3>
+                    </article>
+
+                    <article class="featured-card">
+                        <img src="images/kales.jpg" alt="Fresh sukuma wiki">
+                        <h3 data-i18n="kales">Sukuma Wiki</h3>
+                    </article>
+
+                    <article class="featured-card">
+                        <img src="images/onions.jpg" alt="Fresh onions">
+                        <h3 data-i18n="onions">Fresh Onions</h3>
+                    </article>
+
+                </div>
+
+                <div class="center-button">
+                    <a href="marketplace.html" class="btn primary-btn">
+                        <span data-i18n="viewAllProducts">View All Products</span>
+                        <i class='bx bx-right-arrow-alt'></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="home-cta">
+
+            <div class="wrap">
+                <h2 data-i18n="communityTitle">Be Part of the Avepo Community</h2>
+
+                <p data-i18n="communityDescription">
+                    Are you a farmer looking to reach more buyers,
+                    or a buyer searching for fresh farm produce?
+                    Join Avepo today.
+                </p>
+
+                <a href="register.html" class="btn cta-btn">
+                    <span data-i18n="createAccount">Create an Account</span>
+                    <i class='bx bx-right-arrow-alt'></i>
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p data-i18n="footerText">
+            &copy; 2026 Avepo. Connecting farmers and buyers.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
